@@ -15,11 +15,11 @@
             "id": 5510421,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T00:13:58Z",
+            "last_commit": "2026-11-30T04:01:41Z",
             "open_issues": 113,
             "owner": "barbeau",
             "repo": "gpstest",
-            "stars": 2470,
+            "stars": 2477,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -40,7 +40,7 @@
             "open_issues": 6,
             "owner": "google",
             "repo": "gps-measurement-tools",
-            "stars": 842,
+            "stars": 844,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -213,7 +213,7 @@
             "open_issues": 459,
             "owner": "tomojitakasu",
             "repo": "RTKLIB",
-            "stars": 3177,
+            "stars": 3179,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -234,7 +234,7 @@
             "open_issues": 228,
             "owner": "gnss-sdr",
             "repo": "gnss-sdr",
-            "stars": 2334,
+            "stars": 2335,
             "topics": [
               "c-plus-plus",
               "galileo",
@@ -267,7 +267,7 @@
             "open_issues": 6,
             "owner": "google",
             "repo": "gps-measurement-tools",
-            "stars": 842,
+            "stars": 844,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -350,8 +350,8 @@
             "id": 290630876,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T18:37:09Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-30T18:28:35Z",
+            "open_issues": 5,
             "owner": "kristinemlarson",
             "repo": "gnssrefl",
             "stars": 228,
@@ -453,7 +453,7 @@
             "id": 439256131,
             "language": "Rust",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-29T21:00:44Z",
+            "last_commit": "2026-12-01T07:32:36Z",
             "open_issues": 30,
             "owner": "nav-solutions",
             "repo": "rinex",
@@ -717,7 +717,7 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-19T02:18:24Z",
-            "open_issues": 45,
+            "open_issues": 46,
             "owner": "manankharwar",
             "repo": "fusioncore",
             "stars": 387,
@@ -788,7 +788,7 @@
             "id": 439256131,
             "language": "Rust",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-29T21:00:44Z",
+            "last_commit": "2026-12-01T07:32:36Z",
             "open_issues": 30,
             "owner": "nav-solutions",
             "repo": "rinex",
@@ -816,7 +816,7 @@
             "id": 439256131,
             "language": "Rust",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-29T21:00:44Z",
+            "last_commit": "2026-12-01T07:32:36Z",
             "open_issues": 30,
             "owner": "nav-solutions",
             "repo": "rinex",
@@ -844,7 +844,7 @@
             "id": 439256131,
             "language": "Rust",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-29T21:00:44Z",
+            "last_commit": "2026-12-01T07:32:36Z",
             "open_issues": 30,
             "owner": "nav-solutions",
             "repo": "rinex",
@@ -966,8 +966,8 @@
             "id": 1234333775,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-28T13:10:30Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-01T06:57:18Z",
+            "open_issues": 1,
             "owner": "inuex35",
             "repo": "tightly-coupled-gnss-imu-fgo",
             "stars": 23,
@@ -1024,7 +1024,7 @@
             "id": 1284766396,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-29T15:44:49Z",
+            "last_commit": "2026-11-30T19:20:53Z",
             "open_issues": 0,
             "owner": "neilberkman",
             "repo": "sidereon",
@@ -1113,8 +1113,8 @@
             "id": 1256508460,
             "language": "Fluent",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T23:04:49Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-01T07:20:21Z",
+            "open_issues": 6,
             "owner": "ashfordeOU",
             "repo": "kshana",
             "stars": 11,
@@ -1216,11 +1216,11 @@
             "id": 5510421,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T00:13:58Z",
+            "last_commit": "2026-11-30T04:01:41Z",
             "open_issues": 113,
             "owner": "barbeau",
             "repo": "gpstest",
-            "stars": 2470,
+            "stars": 2477,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -1241,7 +1241,7 @@
             "open_issues": 1,
             "owner": "IPNL-POLYU",
             "repo": "UrbanNavDataset",
-            "stars": 643,
+            "stars": 642,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -1268,7 +1268,7 @@
             "open_issues": 6,
             "owner": "google",
             "repo": "gps-measurement-tools",
-            "stars": 842,
+            "stars": 844,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -1289,7 +1289,7 @@
             "open_issues": 6,
             "owner": "google",
             "repo": "gps-measurement-tools",
-            "stars": 842,
+            "stars": 844,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -1299,7 +1299,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:05:41.603Z",
+    "last_updated": "2026-12-01T07:41:46.689Z",
     "original_repository_info": {
       "archived": false,
       "description": "Community list of open-source GNSS software and resources :satellite:",
