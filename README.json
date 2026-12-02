@@ -19,7 +19,7 @@
             "open_issues": 113,
             "owner": "barbeau",
             "repo": "gpstest",
-            "stars": 2477,
+            "stars": 2479,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -36,7 +36,7 @@
             "id": 67263891,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-19T12:59:44Z",
+            "last_commit": "2026-12-01T09:05:05Z",
             "open_issues": 6,
             "owner": "google",
             "repo": "gps-measurement-tools",
@@ -61,7 +61,7 @@
             "open_issues": 65,
             "owner": "BasicAirData",
             "repo": "GPSLogger",
-            "stars": 517,
+            "stars": 519,
             "topics": [
               "accuracy",
               "altitude",
@@ -213,7 +213,7 @@
             "open_issues": 459,
             "owner": "tomojitakasu",
             "repo": "RTKLIB",
-            "stars": 3179,
+            "stars": 3181,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -230,7 +230,7 @@
             "id": 18740094,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T17:55:22Z",
+            "last_commit": "2026-12-02T10:53:46Z",
             "open_issues": 228,
             "owner": "gnss-sdr",
             "repo": "gnss-sdr",
@@ -263,7 +263,7 @@
             "id": 67263891,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-19T12:59:44Z",
+            "last_commit": "2026-12-01T09:05:05Z",
             "open_issues": 6,
             "owner": "google",
             "repo": "gps-measurement-tools",
@@ -350,8 +350,8 @@
             "id": 290630876,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T18:28:35Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-01T22:53:40Z",
+            "open_issues": 4,
             "owner": "kristinemlarson",
             "repo": "gnssrefl",
             "stars": 228,
@@ -394,6 +394,31 @@
         },
         {
           "node_type": "item",
+          "title": "gtsam_gnss",
+          "description": "A set of custom factors and MATLAB wrappers that use GTSAM for GNSS processing.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Factor graph optimization library for GNSS positining",
+            "homepage": null,
+            "id": 895462026,
+            "language": "C++",
+            "license": "MIT",
+            "last_commit": "2026-05-23T13:55:51Z",
+            "open_issues": 3,
+            "owner": "taroz",
+            "repo": "gtsam_gnss",
+            "stars": 139,
+            "topics": [
+              "fgo",
+              "gnss",
+              "gps"
+            ]
+          },
+          "first_seen": "2026-08-29T00:57:17.414Z"
+        },
+        {
+          "node_type": "item",
           "title": "ge-gnss-visibility",
           "description": "Generates virtual fisheye zenith images from Google Earth at arbitrary locations and automatically determines GNSS visibility",
           "children": [],
@@ -418,31 +443,6 @@
         },
         {
           "node_type": "item",
-          "title": "gtsam_gnss",
-          "description": "A set of custom factors and MATLAB wrappers that use GTSAM for GNSS processing.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Factor graph optimization library for GNSS positining",
-            "homepage": null,
-            "id": 895462026,
-            "language": "C++",
-            "license": "MIT",
-            "last_commit": "2026-05-23T13:55:51Z",
-            "open_issues": 3,
-            "owner": "taroz",
-            "repo": "gtsam_gnss",
-            "stars": 138,
-            "topics": [
-              "fgo",
-              "gnss",
-              "gps"
-            ]
-          },
-          "first_seen": "2026-08-29T00:57:17.414Z"
-        },
-        {
-          "node_type": "item",
           "title": "RINEX-Cli (Download",
           "description": ") - An Open-source application to process RINEX data. It integrates several post processing algorithms, a Precise Position solver (SPP/PPP) and the formation of CGGTTS (special PVT) solutions for remote clock comparison. RINEX-Cli is the 100% open-source combination of teqc, Anubis and gLAB.",
           "children": [],
@@ -454,7 +454,7 @@
             "language": "Rust",
             "license": "MPL-2.0",
             "last_commit": "2026-12-01T07:32:36Z",
-            "open_issues": 30,
+            "open_issues": 31,
             "owner": "nav-solutions",
             "repo": "rinex",
             "stars": 133,
@@ -534,7 +534,7 @@
             "open_issues": 2,
             "owner": "taroz",
             "repo": "MatRTKLIB",
-            "stars": 101,
+            "stars": 102,
             "topics": [
               "gnss",
               "gps"
@@ -644,8 +644,8 @@
             "id": 424319436,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-25T10:27:26Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-02T10:52:57Z",
+            "open_issues": 23,
             "owner": "navforge",
             "repo": "prx",
             "stars": 25,
@@ -789,7 +789,7 @@
             "language": "Rust",
             "license": "MPL-2.0",
             "last_commit": "2026-12-01T07:32:36Z",
-            "open_issues": 30,
+            "open_issues": 31,
             "owner": "nav-solutions",
             "repo": "rinex",
             "stars": 133,
@@ -817,7 +817,7 @@
             "language": "Rust",
             "license": "MPL-2.0",
             "last_commit": "2026-12-01T07:32:36Z",
-            "open_issues": 30,
+            "open_issues": 31,
             "owner": "nav-solutions",
             "repo": "rinex",
             "stars": 133,
@@ -845,7 +845,7 @@
             "language": "Rust",
             "license": "MPL-2.0",
             "last_commit": "2026-12-01T07:32:36Z",
-            "open_issues": 30,
+            "open_issues": 31,
             "owner": "nav-solutions",
             "repo": "rinex",
             "stars": 133,
@@ -927,6 +927,33 @@
         },
         {
           "node_type": "item",
+          "title": "tightly-coupled-gnss-imu-fgo",
+          "description": "Tightly-coupled GNSS RTK + IMU on GTSAM factor graphs: double-differenced code/carrier with LAMBDA ambiguity resolution and fix-and-hold, IMU preintegration, and between-satellite single-differenced Doppler. Results are reproducible end-to-end on the open PPC-Dataset urban Tokyo drives.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Tightly-coupled IMU + GNSS RTK on GTSAM factor graphs",
+            "homepage": null,
+            "id": 1234333775,
+            "language": "Python",
+            "license": "BSD-3-Clause",
+            "last_commit": "2026-12-02T13:11:54Z",
+            "open_issues": 1,
+            "owner": "inuex35",
+            "repo": "tightly-coupled-gnss-imu-fgo",
+            "stars": 27,
+            "topics": [
+              "gnss",
+              "graph-optimization",
+              "imu",
+              "sensor-fusion",
+              "tightly-coupled"
+            ]
+          },
+          "first_seen": "2026-08-29T00:57:17.414Z"
+        },
+        {
+          "node_type": "item",
           "title": "ESP32-GPS",
           "description": "ESP32 GPS Controller, with support for USB Serial, Bluetooth, RTK Corrections, NTRIP Caster/Server/Client and ESP-Now forwarding.",
           "children": [],
@@ -950,33 +977,6 @@
               "nmea",
               "rtcm",
               "rtk"
-            ]
-          },
-          "first_seen": "2026-08-29T00:57:17.414Z"
-        },
-        {
-          "node_type": "item",
-          "title": "tightly-coupled-gnss-imu-fgo",
-          "description": "Tightly-coupled GNSS RTK + IMU on GTSAM factor graphs: double-differenced code/carrier with LAMBDA ambiguity resolution and fix-and-hold, IMU preintegration, and between-satellite single-differenced Doppler. Results are reproducible end-to-end on the open PPC-Dataset urban Tokyo drives.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Tightly-coupled IMU + GNSS RTK on GTSAM factor graphs",
-            "homepage": null,
-            "id": 1234333775,
-            "language": "Python",
-            "license": "BSD-3-Clause",
-            "last_commit": "2026-12-01T06:57:18Z",
-            "open_issues": 1,
-            "owner": "inuex35",
-            "repo": "tightly-coupled-gnss-imu-fgo",
-            "stars": 23,
-            "topics": [
-              "gnss",
-              "graph-optimization",
-              "imu",
-              "sensor-fusion",
-              "tightly-coupled"
             ]
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -1024,7 +1024,7 @@
             "id": 1284766396,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-30T19:20:53Z",
+            "last_commit": "2026-12-02T13:24:37Z",
             "open_issues": 0,
             "owner": "neilberkman",
             "repo": "sidereon",
@@ -1079,30 +1079,6 @@
         },
         {
           "node_type": "item",
-          "title": "GNSS - Rust",
-          "description": "GNSS definitions in Rust. Includes detailed SBAS support.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Definitions for GNSS in Rust",
-            "homepage": null,
-            "id": 711843683,
-            "language": "Rust",
-            "license": "MPL-2.0",
-            "last_commit": "2026-11-18T20:31:12Z",
-            "open_issues": 2,
-            "owner": "nav-solutions",
-            "repo": "gnss",
-            "stars": 11,
-            "topics": [
-              "gnss",
-              "rust"
-            ]
-          },
-          "first_seen": "2026-08-29T00:57:17.414Z"
-        },
-        {
-          "node_type": "item",
           "title": "Kshana",
           "description": "Open, reproducible PNT-resilience simulator in Rust (with Python and WebAssembly bindings). SGP4/SDP4 orbits, IAU 2006/2000A reference frames, GNSS availability/DOP, GNSS/INS fusion, ARAIM/RAIM integrity, SBAS protection levels, and Allan deviations; SGP4 validated against all 666 AIAA 2006-6753 vectors. Includes RINEX/SP3/CCSDS interop and an in-browser playground at https://kshana.dev.",
           "children": [],
@@ -1113,11 +1089,11 @@
             "id": 1256508460,
             "language": "Fluent",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T07:20:21Z",
+            "last_commit": "2026-12-02T14:03:00Z",
             "open_issues": 6,
             "owner": "ashfordeOU",
             "repo": "kshana",
-            "stars": 11,
+            "stars": 12,
             "topics": [
               "aerospace",
               "astrodynamics",
@@ -1139,6 +1115,30 @@
               "vlbi",
               "wasm",
               "webassembly"
+            ]
+          },
+          "first_seen": "2026-08-29T00:57:17.414Z"
+        },
+        {
+          "node_type": "item",
+          "title": "GNSS - Rust",
+          "description": "GNSS definitions in Rust. Includes detailed SBAS support.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Definitions for GNSS in Rust",
+            "homepage": null,
+            "id": 711843683,
+            "language": "Rust",
+            "license": "MPL-2.0",
+            "last_commit": "2026-11-18T20:31:12Z",
+            "open_issues": 2,
+            "owner": "nav-solutions",
+            "repo": "gnss",
+            "stars": 11,
+            "topics": [
+              "gnss",
+              "rust"
             ]
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -1220,7 +1220,7 @@
             "open_issues": 113,
             "owner": "barbeau",
             "repo": "gpstest",
-            "stars": 2477,
+            "stars": 2479,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -1241,7 +1241,7 @@
             "open_issues": 1,
             "owner": "IPNL-POLYU",
             "repo": "UrbanNavDataset",
-            "stars": 642,
+            "stars": 644,
             "topics": []
           },
           "first_seen": "2026-08-29T00:57:17.414Z"
@@ -1264,7 +1264,7 @@
             "id": 67263891,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-19T12:59:44Z",
+            "last_commit": "2026-12-01T09:05:05Z",
             "open_issues": 6,
             "owner": "google",
             "repo": "gps-measurement-tools",
@@ -1285,7 +1285,7 @@
             "id": 67263891,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-19T12:59:44Z",
+            "last_commit": "2026-12-01T09:05:05Z",
             "open_issues": 6,
             "owner": "google",
             "repo": "gps-measurement-tools",
@@ -1299,7 +1299,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:41:46.689Z",
+    "last_updated": "2026-12-02T14:24:19.475Z",
     "original_repository_info": {
       "archived": false,
       "description": "Community list of open-source GNSS software and resources :satellite:",
